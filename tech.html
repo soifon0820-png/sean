@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技術說明 | 晨光早餐店</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', 'Noto Sans TC', '微軟正黑體', sans-serif;
+            background-color: #fffaf2;
+            color: #3e2e1f;
+            line-height: 1.7;
+        }
+        .container { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+
+        header {
+            background: linear-gradient(135deg, #ffd966 0%, #f4b942 100%);
+            padding: 1rem 0;
+            border-bottom: 3px solid #e09f1f;
+        }
+        .header-content {
+            display: flex; align-items: center; justify-content: space-between;
+            flex-wrap: wrap; gap: 1rem;
+        }
+        .logo { display: flex; align-items: center; gap: 12px; }
+        .logo-icon { font-size: 2.5rem; }
+        .logo-text h1 {
+            font-size: 1.6rem; color: #4a2e1a; letter-spacing: 1px;
+        }
+        nav ul { display: flex; list-style: none; gap: 1.5rem; }
+        nav a {
+            text-decoration: none; color: #4a2e1a; font-weight: 600;
+            font-size: 1rem; padding: 0.3rem 0;
+            border-bottom: 2px solid transparent;
+        }
+        nav a:hover { border-bottom-color: #b06d1e; }
+        nav a.active { border-bottom-color: #b06d1e; color: #7a4d16; }
+
+        .page-title {
+            text-align: center; margin: 2.5rem 0 1rem;
+        }
+        .page-title h2 {
+            font-size: 2.2rem; color: #3b2a16;
+            border-bottom: 5px solid #f4b942;
+            display: inline-block; padding-bottom: 0.5rem;
+        }
+        .page-title p {
+            color: #6b543a; margin-top: 0.8rem; font-size: 1.05rem;
+        }
+
+        .tech-card {
+            background: white; border-radius: 24px;
+            padding: 1.8rem 2rem; margin-bottom: 1.8rem;
+            box-shadow: 0 10px 24px rgba(0,0,0,0.04);
+            border: 1px solid #f5e2c1;
+        }
+        .tech-card h3 {
+            font-size: 1.6rem; color: #a15e0e;
+            margin-bottom: 0.8rem;
+            border-left: 8px solid #f4b942;
+            padding-left: 0.9rem;
+            display: flex; align-items: center; gap: 8px;
+        }
+        .tech-card p { margin-bottom: 0.8rem; }
+        .tech-card .where {
+            background: #fef3e0; border-radius: 16px;
+            padding: 0.9rem 1.2rem; margin-top: 1rem;
+            font-size: 0.98rem;
+        }
+        .where strong { color: #b05f0e; }
+        .where a {
+            color: #b05f0e; font-weight: 600;
+            text-decoration: none; border-bottom: 1px dashed #b05f0e;
+        }
+        .where a:hover { color: #7a3f00; }
+
+        .code-sample {
+            background: #2d2d2d; color: #f8f8f2;
+            border-radius: 16px; padding: 1rem 1.4rem;
+            font-family: 'Consolas', 'Monaco', monospace;
+            font-size: 0.9rem; overflow-x: auto;
+            margin: 0.8rem 0; line-height: 1.5;
+        }
+        .code-sample .tag { color: #ff79c6; }
+        .code-sample .attr { color: #50fa7b; }
+        .code-sample .str { color: #f1fa8c; }
+
+        .badge {
+            display: inline-block; background: #f4b942; color: #3d2a12;
+            font-size: 0.8rem; font-weight: 700; padding: 0.15rem 0.8rem;
+            border-radius: 30px; margin-left: 8px; vertical-align: middle;
+        }
+
+        .back-home {
+            display: inline-block; margin: 1.5rem 0 2rem;
+            background: #d68b1c; color: white; font-weight: 700;
+            padding: 0.8rem 2rem; border-radius: 50px;
+            text-decoration: none; box-shadow: 0 5px 0 #9b6211;
+        }
+        .back-home:hover {
+            background: #c07a15; transform: translateY(2px);
+            box-shadow: 0 3px 0 #9b6211;
+        }
+
+        footer {
+            background: #4a2e1a; color: #fae6c3;
+            padding: 1.5rem 0; margin-top: 2rem;
+            border-radius: 40px 40px 0 0; text-align: center;
+            font-size: 0.95rem;
+        }
+
+        @media (max-width: 600px) {
+            .header-content { flex-direction: column; align-items: flex-start; }
+            .tech-card { padding: 1.4rem; }
+            .tech-card h3 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <div class="logo-icon">🍳</div>
+                <div class="logo-text"><h1>晨光早餐 · 技術說明</h1></div>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">首頁</a></li>
+                    <li><a href="tech.html" class="active">技術說明</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-title">
+            <h2>✨ 特殊技術與應用位置</h2>
+            <p>以下彙整本網站使用的特殊技術，並標註其在目標網頁中的實際應用位置。</p>
+        </div>
+
+        <!-- 技術 1 -->
+        <div class="tech-card">
+            <h3>1. CSS Grid 網格佈局 <span class="badge">響應式</span></h3>
+            <p>使用 <code>display: grid</code> 搭配 <code>repeat(auto-fit, minmax(260px, 1fr))</code>，讓菜單卡片自動依螢幕寬度調整欄數，不需額外 media query 即可完成響應式排版。</p>
+            <div class="code-sample">
+                <span class="tag">.menu-grid</span> { <br>
+                &nbsp;&nbsp;<span class="attr">display</span>: grid;<br>
+                &nbsp;&nbsp;<span class="attr">grid-template-columns</span>: <span class="str">repeat(auto-fit, minmax(260px, 1fr))</span>;<br>
+                }
+            </div>
+            <div class="where">
+                <strong>📍 應用位置：</strong>
+                <a href="index.html#menu">首頁 → 人氣菜單區塊</a>（三張菜單卡片：漢堡吐司、蛋餅點心、飲品咖啡）
+            </div>
+        </div>
+
+        <!-- 技術 2 -->
+        <div class="tech-card">
+            <h3>2. CSS 漸層背景 <span class="badge">視覺設計</span></h3>
+            <p>頁首使用 <code>linear-gradient(135deg, #ffd966, #f4b942)</code> 製作溫暖漸層，搭配圓角與陰影，營造晨光感。</p>
+            <div class="code-sample">
+                <span class="attr">header</span> {<br>
+                &nbsp;&nbsp;<span class="attr">background</span>: <span class="str">linear-gradient(135deg, #ffd966 0%, #f4b942 100%)</span>;<br>
+                }
+            </div>
+            <div class="where">
+                <strong>📍 應用位置：</strong>
+                <a href="index.html">首頁 → 頁首 Header 背景</a> 與 <a href="tech.html">本頁頁首</a>
+            </div>
+        </div>
+
+        <!-- 技術 3 -->
+        <div class="tech-card">
+            <h3>3. Flexbox 彈性佈局 <span class="badge">多處使用</span></h3>
+            <p>大量使用 <code>display: flex</code> 處理導覽列、特色標籤、菜單卡片內部與頁尾排版，並搭配 <code>flex-wrap: wrap</code> 讓小螢幕自動換行。</p>
+            <div class="code-sample">
+                <span class="attr">.header-content</span> {<br>
+                &nbsp;&nbsp;<span class="attr">display</span>: flex; <span class="attr">justify-content</span>: space-between; <span class="attr">flex-wrap</span>: wrap;<br>
+                }
+            </div>
+            <div class="where">
+                <strong>📍 應用位置：</strong>
+                <a href="index.html">首頁 → 導覽列、特色標籤區、菜單卡片、關於我們區塊、頁尾</a>
+            </div>
+        </div>
+
+        <!-- 技術 4 -->
+        <div class="tech-card">
+            <h3>4. 偽類與過場動畫 <span class="badge">互動效果</span></h3>
+            <p>使用 <code>:hover</code> 偽類搭配 <code>transform: translateY()</code> 與 <code>transition</code>，讓菜單卡片滑鼠移過時微微上浮，按鈕按下時有立體回饋。</p>
+            <div class="code-sample">
+                <span class="tag">.menu-card:hover</span> {<br>
+                &nbsp;&nbsp;<span class="attr">transform</span>: <span class="str">translateY(-6px)</span>;<br>
+                &nbsp;&nbsp;<span class="attr">box-shadow</span>: <span class="str">0 20px 30px rgba(212,139,28,0.12)</span>;<br>
+                }
+            </div>
+            <div class="where">
+                <strong>📍 應用位置：</strong>
+                <a href="index.html#menu">首頁 → 菜單卡片 hover 上浮效果</a>、<a href="index.html#home">「查看菜單」按鈕 hover 立體效果</a>
+            </div>
+        </div>
+
+        <!-- 技術 5 -->
+        <div class="tech-card">
+            <h3>5. 響應式設計 (Media Queries) <span class="badge">RWD</span></h3>
+            <p>使用 <code>@media (max-width: 700px)</code> 與 <code>480px</code> 斷點，調整字級、間距與排列方向，確保手機與平板都能正常瀏覽。</p>
+            <div class="code-sample">
+                <span class="attr">@media</span> (max-width: 700px) {<br>
+                &nbsp;&nbsp;<span class="tag">.header-content</span> { <span class="attr">flex-direction</span>: column; }<br>
+                }
+            </div>
+            <div class="where">
+                <strong>📍 應用位置：</strong>
+                <a href="index.html">首頁 → 頁首、主視覺、菜單區塊</a> 與 <a href="tech.html">本頁</a> 皆含響應式斷點
+            </div>
+        </div>
+
+        <!-- 技術 6 -->
+        <div class="tech-card">
+            <h3>6. 錨點連結 (Anchor Link) <span class="badge">導覽</span></h3>
+            <p>透過 <code>href="#menu"</code>、<code>href="#about"</code> 等錨點，點擊導覽列即可跳至對應區塊，提升使用者體驗。</p>
+            <div class="where">
+                <strong>📍 應用位置：</strong>
+                <a href="index.html">首頁 → 導覽列「菜單」「關於我們」連結</a>、頁尾連結
+            </div>
+        </div>
+
+        <!-- 技術 7 -->
+        <div class="tech-card">
+            <h3>7. 跨頁面導覽 <span class="badge">多頁式網站</span></h3>
+            <p>本網站為多頁式結構，<code>index.html</code> 與 <code>tech.html</code> 透過導覽列互相連結，並以 <code>class="active"</code> 標示目前所在頁面。</p>
+            <div class="where">
+                <strong>📍 應用位置：</strong>
+                <a href="index.html">首頁 → 導覽列「技術說明 ✨」</a> 與 <a href="tech.html">本頁 → 導覽列「首頁」</a>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-home">← 返回早餐店首頁</a>
+    </main>
+
+    <footer>
+        © 2025 晨光早餐店 | 期末實作網站 · 技術說明頁
+    </footer>
+</body>
+</html>
